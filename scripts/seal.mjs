@@ -30,10 +30,10 @@ function loadWallet() {
 async function fund(connection, address) {
   if (await connection.getBalance(address)) return;
   try {
-    const signature = await connection.requestAirdrop(address, LAMPORTS_PER_SOL / 10);
+    const signature = await connection.requestAirdrop(address, LAMPORTS_PER_SOL / 1000);
     await connection.confirmTransaction({ signature, ...(await connection.getLatestBlockhash()) });
-  } catch {
-    console.error(`The devnet faucet refused. Get free test SOL at https://faucet.solana.com for\n  ${address}\nthen run this again.`);
+  } catch (error) {
+    console.error(`The devnet faucet refused: ${error.message}\nGet free test SOL at https://faucet.solana.com for\n  ${address}\nthen run this again.`);
     process.exit(1);
   }
 }

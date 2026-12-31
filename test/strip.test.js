@@ -54,3 +54,8 @@ test('real data: the written copy matches the strip', () => {
   assert.equal(real.holes.filter((h) => h.kind === 'fork' && h.date < '2026-04').length, 9);
   assert.ok(real.holes.filter((h) => h.date >= '2026-10-06').every((h) => h.kind !== 'fork'));
 });
+
+test('real data: the last three holes of the year are this project', () => {
+  assert.deepEqual(real.holes.slice(-3).map((h) => h.repo), Array(3).fill('year-music-box'));
+  assert.equal(real.holes.filter((h) => h.repo === 'year-music-box').length, 3);
+});

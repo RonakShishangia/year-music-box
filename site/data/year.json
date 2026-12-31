@@ -922,6 +922,30 @@
    "repo": "NotchDeck",
    "title": "Make the launch page's notch match the app (#41)",
    "url": "https://github.com/RonakShishangia/NotchDeck/commit/95567c014781037cd2ed4e8a9aa2c733197134b3"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:22",
+   "kind": "commit",
+   "repo": "year-music-box",
+   "title": "2026, as a music box",
+   "url": "https://github.com/RonakShishangia/year-music-box/commit/56ab10e80819caf6c6cec9726e1f75cd9ed20cff"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:23",
+   "kind": "commit",
+   "repo": "year-music-box",
+   "title": "Give only the deploy job permission to deploy",
+   "url": "https://github.com/RonakShishangia/year-music-box/commit/9b868169028199a44e6fb432afe9d6c40873117e"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "21:27",
+   "kind": "commit",
+   "repo": "year-music-box",
+   "title": "Point the post at its images",
+   "url": "https://github.com/RonakShishangia/year-music-box/commit/a81363833e1a0a98507f058a0bfc93943476bf1f"
   }
  ]
 }

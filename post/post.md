@@ -1,5 +1,5 @@
 ---
-title: I was active on 15 days in 2026. I turned the year into a music box, silence included
+title: I was active on 16 days in 2026. I turned the year into a music box, silence included
 published: false
 tags: devchallenge, newyearchallenge, webdev, solana
 cover_image: https://ronakshishangia.github.io/year-music-box/cover.png
@@ -9,9 +9,9 @@ cover_image: https://ronakshishangia.github.io/year-music-box/cover.png
 
 ## What I Built
 
-My public GitHub graph for 2026 has activity on 15 days. The other 350 are empty, and 196 of those are in a row.
+My public GitHub graph for 2026 has activity on 16 days. The other 349 are empty, and 196 of those are in a row.
 
-A normal year in review would hide that. It would show the total, 115 things done, and skip the part where nothing happened from March to October. I wanted an archive that kept the gap.
+A normal year in review would hide that. It would show the total, 118 things done, and skip the part where nothing happened from March to October. I wanted an archive that kept the gap.
 
 So I built a music box. The year is a strip of punched paper, one ruled column per day and one row per hour. Every public commit, pull request, release and fork is a hole. You turn the crank, the paper runs under a steel comb, and each hole plucks a note. Where there are no holes, you hear nothing, for as long as the nothing lasted.
 
@@ -19,7 +19,7 @@ Once I could hear it, the year had three parts:
 
 - **Borrowed, January to March.** Nine forks of other people's projects, a shell script for clearing out `node_modules`, and one docs pull request that I managed to open twice.
 - **Rest, 24 March to 5 October.** 196 blank days. At playing speed that is 33 seconds of silence.
-- **Mine, October to December.** A new profile page, then [NotchDeck](https://github.com/RonakShishangia/NotchDeck), a Mac app that lives in the MacBook notch, and [TV Mirror](https://github.com/RonakShishangia/tv-mirror), which puts an iPhone or Mac screen on an Android TV. 29 December alone has 27 holes.
+- **Mine, October to December.** A new profile page, then [NotchDeck](https://github.com/RonakShishangia/NotchDeck), a Mac app that lives in the MacBook notch, and [TV Mirror](https://github.com/RonakShishangia/tv-mirror), which puts an iPhone or Mac screen on an Android TV. 29 December alone has 27 holes. The last three holes of the year, on 31 December, are the first commits of this music box.
 
 I started the year collecting other people's work and ended it releasing my own. I hadn't noticed that until I saw it on paper.
 
