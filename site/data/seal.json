@@ -1,0 +1,5 @@
+{
+ "cluster": "devnet",
+ "rpc": "https://api.devnet.solana.com",
+ "signature": "4hgndJuQZzEfGP4B2QNcyKnhPhXMSTqzKgXdHedsRZ8CrMP3rDZ9QzvPnreSyzRqvdNYbmnAw3REDzFW6BywCRCK"
+}
