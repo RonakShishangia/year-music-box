@@ -4,7 +4,7 @@ A year of public GitHub activity, punched into a paper strip you can crank throu
 
 **Play it:** https://ronakshishangia.github.io/year-music-box/
 
-![The strip at 29 December, with the comb reading a run of holes](site/cover.png)
+[![The strip at 29 December, with the comb reading a run of holes](https://ronakshishangia.github.io/year-music-box/cover.png)](https://ronakshishangia.github.io/year-music-box/)
 
 ## Punch your own year
 
