@@ -1,0 +1,927 @@
+{
+ "user": "RonakShishangia",
+ "year": 2026,
+ "timeZone": "Asia/Kolkata",
+ "punches": [
+  {
+   "date": "2026-01-03",
+   "time": "18:14",
+   "kind": "fork",
+   "repo": "Agent-Skills-for-Context-Engineering",
+   "title": "Forked muratcankoylan/Agent-Skills-for-Context-Engineering",
+   "url": "https://github.com/RonakShishangia/Agent-Skills-for-Context-Engineering"
+  },
+  {
+   "date": "2026-01-10",
+   "time": "21:21",
+   "kind": "commit",
+   "repo": "remove-node-modules",
+   "title": "Initial commit: Add script to remove node_modules directories and package-lock.json files",
+   "url": "https://github.com/RonakShishangia/remove-node-modules/commit/cb067c91bf107fb4551ff0364da616c2143641a6"
+  },
+  {
+   "date": "2026-01-10",
+   "time": "21:23",
+   "kind": "commit",
+   "repo": "remove-node-modules",
+   "title": "Add README and LICENSE",
+   "url": "https://github.com/RonakShishangia/remove-node-modules/commit/9e29a33c8f1305009a9b190d0b71bf604353051c"
+  },
+  {
+   "date": "2026-01-10",
+   "time": "21:27",
+   "kind": "commit",
+   "repo": "remove-node-modules",
+   "title": "Enhance README with detailed features, installation instructions, and usage examples",
+   "url": "https://github.com/RonakShishangia/remove-node-modules/commit/062edb37c4baf210381888c3341e3ef86d766e9c"
+  },
+  {
+   "date": "2026-01-11",
+   "time": "10:26",
+   "kind": "fork",
+   "repo": "SkyReels-V2",
+   "title": "Forked SkyworkAI/SkyReels-V2",
+   "url": "https://github.com/RonakShishangia/SkyReels-V2"
+  },
+  {
+   "date": "2026-01-11",
+   "time": "20:16",
+   "kind": "fork",
+   "repo": "llm-council",
+   "title": "Forked karpathy/llm-council",
+   "url": "https://github.com/RonakShishangia/llm-council"
+  },
+  {
+   "date": "2026-01-11",
+   "time": "20:20",
+   "kind": "fork",
+   "repo": "autocoder",
+   "title": "Forked AutoForgeAI/autoforge",
+   "url": "https://github.com/RonakShishangia/autocoder"
+  },
+  {
+   "date": "2026-01-26",
+   "time": "08:51",
+   "kind": "fork",
+   "repo": "turkey-build",
+   "title": "Forked rangerchaz/turkey-build",
+   "url": "https://github.com/RonakShishangia/turkey-build"
+  },
+  {
+   "date": "2026-01-26",
+   "time": "09:26",
+   "kind": "pr",
+   "repo": "turkey-build",
+   "title": "docs: add REPORT-AGENT documentation for status and analytics reporting",
+   "url": "https://github.com/rangerchaz/turkey-build/pull/1"
+  },
+  {
+   "date": "2026-01-26",
+   "time": "10:40",
+   "kind": "pr",
+   "repo": "turkey-build",
+   "title": "docs: add REPORT-AGENT documentation for status and analytics reporting",
+   "url": "https://github.com/rangerchaz/turkey-build/pull/2"
+  },
+  {
+   "date": "2026-03-13",
+   "time": "12:16",
+   "kind": "fork",
+   "repo": "Uncodixfy",
+   "title": "Forked cyxzdev/Uncodixfy",
+   "url": "https://github.com/RonakShishangia/Uncodixfy"
+  },
+  {
+   "date": "2026-03-18",
+   "time": "22:00",
+   "kind": "fork",
+   "repo": "everything-claude-code",
+   "title": "Forked affaan-m/ECC",
+   "url": "https://github.com/RonakShishangia/everything-claude-code"
+  },
+  {
+   "date": "2026-03-21",
+   "time": "10:23",
+   "kind": "fork",
+   "repo": "RuView",
+   "title": "Forked ruvnet/RuView",
+   "url": "https://github.com/RonakShishangia/RuView"
+  },
+  {
+   "date": "2026-03-23",
+   "time": "05:05",
+   "kind": "fork",
+   "repo": "MiroFish",
+   "title": "Forked 666ghj/MiroFish",
+   "url": "https://github.com/RonakShishangia/MiroFish"
+  },
+  {
+   "date": "2026-10-06",
+   "time": "23:31",
+   "kind": "commit",
+   "repo": "RonakShishangia",
+   "title": "Redesign profile README",
+   "url": "https://github.com/RonakShishangia/RonakShishangia/commit/df14adf2556d348e411c3967ded590c40ea575ac"
+  },
+  {
+   "date": "2026-10-06",
+   "time": "23:55",
+   "kind": "commit",
+   "repo": "RonakShishangia",
+   "title": "Redesign profile as an AI-rendered, pixel-assembled README",
+   "url": "https://github.com/RonakShishangia/RonakShishangia/commit/e1527cb22184fd88c095a176d5b26bdd6392aed0"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:01",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "NotchDeck 1.0.0 with Sparkle updates and a launch page",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/e8e6cc4e78571fe0315c0603d382910563446b36"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:03",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Launch page: read the release list so there's no 404 before the first release",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/4893ef23cd7a57a18027d7f30d24dd00913e7cb5"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:19",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Preview releases before a Developer ID exists",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/d584a88b139a0e03485262db8c67a7256909b836"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:20",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Add Scripts/set-release-secrets.sh for full releases",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/62f563eed6f91c0b837c2b07ce54f8526dc40f36"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:22",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.1",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.1"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:23",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release notes for people installing NotchDeck",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/a63d83179136e87920509193e9ad676e7c06bb3a"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "13:52",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Record copied images in clipboard history",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/4"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:22",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Record copied images in clipboard history (#4)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/1f2e53c6156e8206d62a7b10af88ed36ef47fd72"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:27",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.2, and the launch video script",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/5"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:33",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.2, and the launch video script (#5)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/e11240c05d8a07357e5c8091aec548840cede71f"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:37",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.2",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.2"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:46",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "AirDrop sends copied images",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/6"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:51",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "AirDrop sends copied images (#6)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/ea05102e4927cce602ded5238a7c997db2d9e41f"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:54",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Release branches, and notes for v1.0.0-preview.3",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/7"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:57",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release branches, and notes for v1.0.0-preview.3 (#7)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/39114fa55c107afb3bac7a1f8988e638d85b0156"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:00",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.3",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.3"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:36",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Claude Code setup: CLAUDE.md, shared settings and a format hook",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/8"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:38",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Claude Code setup: CLAUDE.md, shared settings and a format hook (#8)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/1a21a2a4b0c750df7a3e8b6813b19d7ef3e11c3f"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:01",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Redesign the launch page",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/9"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:04",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Redesign the launch page (#9)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/1bf494e869f8c4eb4746b76a78711803a4444937"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:38",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Home tile: show which other app is playing, with optional live video",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/10"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:12",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Home tile: show which other app is playing, with optional live video (#10)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/d91220e8309b042505d04b5d2f832ef42b74fecd"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:29",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Clipboard: pin clips",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/11"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:38",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Clipboard: pin clips (#11)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/44abfa2e56893457d136f46b69d99e0b09dca2fe"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:45",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.4",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/12"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:47",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.4 (#12)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/c92cba9f6dfc8cfa3e8debcdec6349b56fb7570a"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:48",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bring release/1.0 up to date for v1.0.0-preview.4",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/13"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:54",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.4",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.4"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "12:01",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Launch page: privacy facts for pins and live video",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/14"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "12:04",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Launch page: privacy facts for pins and live video (#14)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/6dacac50851f1b0456ea4dbc30ae056245da7a16"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Closed notch: hide a full-screen app's own playback",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/16"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:49",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Closed notch: hide a full-screen app's own playback (#16)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/0ce2162944845c9ca4c905b4b39fa92b2510dc1f"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:50",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.5",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/17"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:55",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.5 (#17)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/6f0961a5014426a73a1ac905780618c6acd9a2aa"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:55",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bring release/1.0 up to date for v1.0.0-preview.5",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/18"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:56",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bring release/1.0 up to date for v1.0.0-preview.5",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/19"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:17",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.5",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.5"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:22",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Docs: update release branches from a branch that merges main",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/20"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:25",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Docs: update release branches from a branch that merges main (#20)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/74764bb74377394461e33b25f56f5d4973a1e050"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:44",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "TV Mirror 0.1: screen mirroring receiver for Android TV, and its website",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/0ed0cf8961fcfb1088756ff2f48a687ae16dce9e"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:57",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Limit pairing codes nobody types",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/b084f722bc6dca8f02bd3e22ec3633252f2ad00d"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "17:54",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Site and README: name the Mac, describe the code limit",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/a3b3c862112d5084c7f8f1a3345b96b38644bf50"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:14",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Fix re-pairing: let a pairing code take 3 tries",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/b52edc15576a05b6249d58ff2776cac86dae228a"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:22",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Expire an untyped pairing code after 2 minutes",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/fbc09001ba866990015578cf0c1149df0f55b3ce"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:58",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Version 0.2: music, YouTube video links, 60 fps, more devices, tests",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/e96b65b6aa20481ac61e1735ad1e424822b3b88e"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "19:04",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Harden music, cover art and video links against a misbehaving sender",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/548756ac5c230ab6c5b3188c8cbe9d984afa0a3f"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "19:10",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Video links need the code too; refuse links into the home network",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/54ad2cb2f2e8e1f33afdda7d011dcefd9991b966"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:16",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Site: show a Mac beside the iPhone in the hero",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/348b6d863d31b77f2297a07bd231066dbfbc11f1"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:24",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Docs: explain music, YouTube, the settings and the smaller behaviours",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/aafb5e27c9fce2f2116c8b1a3ea8bdca637830c7"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:34",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Tests: use a made-up address in the remote-control test",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/02a6f9662c5cbb914a0faf977035d71dbc1a20b0"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:34",
+   "kind": "release",
+   "repo": "tv-mirror",
+   "title": "Released TV Mirror 0.2",
+   "url": "https://github.com/RonakShishangia/tv-mirror/releases/tag/v0.2"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:50",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "README: banner, feature screenshots, quick start and a diagram",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/147a01fff65d24d80e480d308bf43db604c74fa1"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:57",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Repository: contributing guide, issue forms, Dependabot and safer releases",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/5cebf292c157f57a7e70b91fac9c9ffe61593ceb"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "01:59",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "CI: name the job \"Test and build\", the check main requires",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/13a803061decd3077abd951839fdcbfa4c112482"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:06",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Site: link preview shows the TV, iPhone and Mac picture",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/c5ec425f2098c9481d47bb239c680d78bdeecb5d"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:09",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Dependabot: stay on Gradle 8 until the move to Android Gradle plugin 9",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/2df7702c60cebce9168332c16408d6e5f719be39"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:13",
+   "kind": "commit",
+   "repo": "tv-mirror",
+   "title": "Keep .bat files exactly as committed",
+   "url": "https://github.com/RonakShishangia/tv-mirror/commit/dd1a98b72b20b631f036ab4875ad68e0a23e9da0"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Queue pop-ups, and show important ones in the open notch",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/21"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Choose and reorder tabs, and switch them from the keyboard",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/22"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Battery pop-ups, and a Focus timer with breaks",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/23"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Meetings: heads-up, countdown and Join",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/24"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Convert images on the Shelf, and search the clipboard history",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/25"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bluetooth connection pop-ups",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/26"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:44",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Claude Code status and permission requests in the notch",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/27"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:17",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Queue pop-ups, and show important ones in the open notch (#21)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/24c18012cabfb46562af37c3af773e394e3c0076"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:20",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Choose and reorder tabs, and switch them from the keyboard (#22)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/070861ff2e074153aae2e1c8efbe6ee9334fc756"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:23",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Battery pop-ups, and a Focus timer with breaks (#23)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/4bd5de120b82edad0847607fcc523d6b6ad7c917"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:31",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Meetings: heads-up, countdown and Join (#24)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/f5dc71208239ab5c71f24d344ebc9553a192d3af"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:43",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Convert images on the Shelf, and search the clipboard history (#25)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/4d1c38295326f37bf8ac419969225b218fd2d92f"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:47",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Bluetooth connection pop-ups (#26)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/7e5f0c62f80fa21a709bd2d1837d30d465e5a08b"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:17",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Claude Code status and permission requests in the notch (#27)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/1c1c80c6d712f357c5f13cfc23c26744b5e8600e"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:47",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.6",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/28"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:47",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bring release/1.0 up to date for v1.0.0-preview.6",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/29"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:47",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Redesign the launch page around a working notch",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/30"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:07",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Release notes for v1.0.0-preview.6 (#28)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/85dc1058842f90d6d8d77933a9e53a6acb0eccc4"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:36",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.6",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.6"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:40",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Redesign the launch page around a working notch (#30)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/376934d9384e17540d2fc8736ead9c59e013311c"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:45",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Hide the notch from screen sharing",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/31"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:34",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Desk tab and link downloads on the Shelf",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/32"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:43",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Look and feel: accents, glow, atmospheres, Party Mode, standby, levels",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/33"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "19:58",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bigger changes: Home tiles, downloads, pockets, shell, voice follow, displays",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/34"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:17",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Live features: weather, messages with replies, lyrics and markets",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/35"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:53",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Add 19 translations, so NotchDeck speaks 20 languages",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/36"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "23:51",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Hide the notch from screen sharing (#31)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/0e9bb455587365771fbd17ddb55ed814e74821e9"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "00:05",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Desk tab and link downloads on the Shelf (#32)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/b7f11496f7030399a32277ee2e331e767bc04cef"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "01:28",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Look and feel: accents, glow, atmospheres, Party Mode, standby, levels (#33)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/d367e5f352947153f9eb87a5edace73fe772c53d"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:45",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Bigger changes: Home tiles, downloads, pockets, shell, voice follow, displays (#34)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/a68049ad255b358b67ca7c74af50d4ae1c5c8ae5"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:49",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Live features: weather, messages with replies, lyrics and markets (#35)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/88ea7a40ce75cc3120010ee39895e7bd73bb8992"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:58",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Add 19 translations, so NotchDeck speaks 20 languages (#36)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/f2e16f625d01eab1550ebd28b343db9c27bf3b6e"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:11",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Show every new feature on the launch page",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/37"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:07",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Finish the Preview 7 notes, and steady the agent socket tests",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/38"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:20",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Finish the Preview 7 notes, and steady the agent socket tests (#38)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/114b6e96732289a982896a211e507b0eaaee6bd7"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:20",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Bring release/1.0 up to date for v1.0.0-preview.7",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/39"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:38",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Give links to the launch page a new preview picture",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/40"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:59",
+   "kind": "release",
+   "repo": "NotchDeck",
+   "title": "Released NotchDeck 1.0.0-preview.7",
+   "url": "https://github.com/RonakShishangia/NotchDeck/releases/tag/v1.0.0-preview.7"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:00",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Show every new feature on the launch page (#37)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/fc5b7e50ccc0f3c7d5405a5b4f0141ceea6ca003"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "12:24",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Give links to the launch page a new preview picture (#40)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/020aca5e1ce5a2818fe8b6c989fc0c9e47092df4"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:26",
+   "kind": "pr",
+   "repo": "NotchDeck",
+   "title": "Make the launch page's notch match the app",
+   "url": "https://github.com/RonakShishangia/NotchDeck/pull/41"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:35",
+   "kind": "commit",
+   "repo": "NotchDeck",
+   "title": "Make the launch page's notch match the app (#41)",
+   "url": "https://github.com/RonakShishangia/NotchDeck/commit/95567c014781037cd2ed4e8a9aa2c733197134b3"
+  }
+ ]
+}

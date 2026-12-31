@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026, as a music box</title>
+<meta name="description" content="Ronak Shishangia's public GitHub year, punched into a paper strip you can crank through a music box.">
+<meta property="og:title" content="2026, as a music box">
+<meta property="og:description" content="A year of commits, punched into paper. Turn the crank to hear it, silence included.">
+<meta property="og:image" content="https://ronakshishangia.github.io/year-music-box/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#b92b1b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>2026, as a music box</h1>
+  <p>Every hole is something I did in public on GitHub. <span data-count="punched">15</span> days have holes. <span data-count="blank">350</span> are blank paper. Turn the crank and you’ll hear both.</p>
+</header>
+
+<main>
+  <section id="machine" aria-label="Music box">
+    <canvas id="strip" tabindex="0" role="slider" aria-label="Paper strip, one step per day" aria-valuemin="1" aria-valuemax="365" aria-valuenow="1"></canvas>
+    <canvas id="ribbon" aria-hidden="true"></canvas>
+    <div class="controls">
+      <svg id="crank" viewBox="-60 -60 120 120" aria-hidden="true">
+        <circle r="56" fill="#6d130a"/>
+        <g id="crank-arm">
+          <rect x="-7" y="-46" width="14" height="52" rx="7" fill="#c3cad0"/>
+          <circle r="11" fill="#7f8a93"/>
+          <circle cy="-38" r="14" fill="#f3f5f1"/>
+        </g>
+      </svg>
+      <button id="play" class="primary" disabled>Play the year</button>
+      <div id="readout" aria-live="polite">
+        <p id="when"></p>
+        <p id="what"></p>
+      </div>
+    </div>
+    <noscript><p>The music box needs JavaScript.</p></noscript>
+  </section>
+
+  <section class="movements" aria-label="The year in three parts">
+    <article data-section="2026-01-01">
+      <h3>Borrowed</h3>
+      <p>January to March: nine forks of other people’s projects, one shell script of my own for clearing out node_modules, and the same docs pull request opened twice. The holes are small because a fork is a small thing to do.</p>
+      <button>Play from January</button>
+    </article>
+    <article data-section="2026-03-24">
+      <h3>Rest</h3>
+      <p><span data-count="restDays">196</span> days with nothing public on them. A contribution graph draws this as failure. A music box plays it as a rest, <span data-count="restSeconds">33</span> seconds long, and I didn’t cut it.</p>
+      <button>Play the rest</button>
+    </article>
+    <article data-section="2026-10-06">
+      <h3>Mine</h3>
+      <p>October to December: a new profile page, then NotchDeck, a Mac app that lives in the notch, then TV Mirror, which puts an iPhone on an Android TV. Every hole from here on is in something I started.</p>
+      <button>Play from October</button>
+    </article>
+  </section>
+
+  <section class="reading">
+    <h2>How to read the strip</h2>
+    <p>Time runs left to right, one ruled column per day. The row is the hour, in India: midnight is the lowest note and 11 pm the highest, so a morning’s work climbs and a late night starts from the bottom. Busy days get more paper, enough that no two holes overlap.</p>
+    <ul class="key">
+      <li><svg viewBox="0 0 40 20" aria-hidden="true"><circle cx="20" cy="10" r="7"/></svg>Commit</li>
+      <li><svg viewBox="0 0 40 20" aria-hidden="true"><rect x="14" y="4" width="12" height="12"/></svg>Pull request</li>
+      <li><svg viewBox="0 0 40 20" aria-hidden="true"><rect x="3" y="3" width="34" height="14" rx="7"/></svg>Release, which rings longer</li>
+      <li><svg viewBox="0 0 40 20" aria-hidden="true"><circle cx="20" cy="10" r="3.5"/></svg>Fork, which is quieter</li>
+    </ul>
+    <p>Drag the paper, turn the crank, or focus the strip and use the arrow keys to step a day at a time.</p>
+  </section>
+
+  <section class="seal">
+    <h2>The seal</h2>
+    <p>You can’t un-punch a hole. A JSON file is easier to edit, so the strip has a fingerprint, and changing one minute of one commit changes all of it.</p>
+    <p class="hash"><code id="hash">Working it out…</code></p>
+    <p id="seal-state"></p>
+    <button id="check" hidden>Check the seal</button>
+    <p id="verdict" role="status"></p>
+  </section>
+
+  <details>
+    <summary>All <span data-count="holes">115</span> holes, as a list</summary>
+    <div id="list"></div>
+  </details>
+</main>
+
+<footer>
+  <p>Made by Ronak Shishangia for the DEV New Year Challenge. <a href="https://github.com/RonakShishangia/year-music-box">Get the code and punch your own year</a>.</p>
+</footer>
+</body>
+</html>
