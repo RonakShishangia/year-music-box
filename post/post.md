@@ -23,8 +23,6 @@ Once I could hear it, the year had three parts:
 
 I started the year collecting other people's work and ended it releasing my own. I hadn't noticed that until I saw it on paper.
 
-<!-- RONAK: the strongest thing you can add is one or two true sentences here about what you were doing between March and October. Delete this comment if you'd rather leave the silence unexplained. -->
-
 ## Demo
 
 **[Play the music box](https://ronakshishangia.github.io/year-music-box/)** (sound on, about 80 seconds for the whole year)
@@ -33,11 +31,11 @@ You can press play, drag the paper, turn the crank, or step a day at a time with
 
 The busiest stretch, starting on [17 December](https://ronakshishangia.github.io/year-music-box/#2026-12-17):
 
-![A paper strip under a steel comb, with rows of holes for 17 and 18 December](DECEMBER_IMAGE)
+![A paper strip under a steel comb, with rows of holes for 17 and 18 December](https://raw.githubusercontent.com/RonakShishangia/year-music-box/main/post/december.png)
 
 And [30 June](https://ronakshishangia.github.io/year-music-box/#2026-06-30), day 99 of blank paper:
 
-![The same strip in late June, with no holes at all](REST_IMAGE)
+![The same strip in late June, with no holes at all](https://raw.githubusercontent.com/RonakShishangia/year-music-box/main/post/rest.png)
 
 ## Code
 
