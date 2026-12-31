@@ -37,7 +37,7 @@ The site is plain HTML, CSS and JavaScript modules, with no build step and no ru
 
 ## The seal
 
-`npm run seal` writes the SHA-256 of `year.json` into a memo on Solana **devnet**. The page fingerprints the file it just played and compares the two. The script makes a throwaway key in `.wallet.json`, which git ignores. Never put real funds in it.
+`npm run seal` writes the SHA-256 of `year.json` into a memo on Solana **devnet**. The page fingerprints the file it just played and compares the two. The script makes a throwaway key in `.wallet.json`, which git ignores, and asks you to send it a little free test SOL from [Solana's faucet](https://faucet.solana.com). Never put real funds in it.
 
 A seal proves the file hasn't changed since the sealing time. It doesn't prove the commits themselves are honest, and devnet can be reset, in which case the page says it can't check.
 

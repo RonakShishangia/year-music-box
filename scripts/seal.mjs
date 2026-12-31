@@ -3,7 +3,7 @@
 // for this one job, is ignored by git, and must never hold real funds.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import {
-  Connection, Keypair, LAMPORTS_PER_SOL, PublicKey, Transaction, TransactionInstruction, sendAndConfirmTransaction,
+  Connection, Keypair, PublicKey, Transaction, TransactionInstruction, sendAndConfirmTransaction,
 } from '@solana/web3.js';
 import { fingerprint, memoFor } from '../site/js/seal.js';
 
@@ -27,22 +27,14 @@ function loadWallet() {
   return wallet;
 }
 
-async function fund(connection, address) {
-  if (await connection.getBalance(address)) return;
-  try {
-    const signature = await connection.requestAirdrop(address, LAMPORTS_PER_SOL / 1000);
-    await connection.confirmTransaction({ signature, ...(await connection.getLatestBlockhash()) });
-  } catch (error) {
-    console.error(`The devnet faucet refused: ${error.message}\nGet free test SOL at https://faucet.solana.com for\n  ${address}\nthen run this again.`);
-    process.exit(1);
-  }
-}
-
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const hash = await fingerprint(readFileSync(new URL('../site/data/year.json', import.meta.url)));
   const wallet = loadWallet();
   const connection = new Connection(RPC, 'confirmed');
-  await fund(connection, wallet.publicKey);
+  if (!(await connection.getBalance(wallet.publicKey))) {
+    console.error(`The seal costs 0.000005 test SOL. Get some free at https://faucet.solana.com for\n  ${wallet.publicKey}\nthen run this again.`);
+    process.exit(1);
+  }
   const signature = await sendAndConfirmTransaction(connection, sealTransaction(hash, wallet.publicKey), [wallet]);
   writeFileSync(
     new URL('../site/data/seal.json', import.meta.url),
