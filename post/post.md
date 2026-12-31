@@ -29,7 +29,7 @@ I started the year collecting other people's work and ended it releasing my own.
 
 You can press play, drag the paper, turn the crank, or step a day at a time with the arrow keys.
 
-The busiest stretch, starting on [17 December](https://ronakshishangia.github.io/year-music-box/#2026-12-17):
+TV Mirror's first release, starting on [17 December](https://ronakshishangia.github.io/year-music-box/#2026-12-17). The second half drops to the bottom of the paper because it was past midnight:
 
 ![A paper strip under a steel comb, with rows of holes for 17 and 18 December](https://raw.githubusercontent.com/RonakShishangia/year-music-box/main/post/december.png)
 
